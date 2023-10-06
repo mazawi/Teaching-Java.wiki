@@ -74,4 +74,80 @@ Every executable Java program consists of a class...
 that contains a method named main...
 that contains the statements to be executed
 The previous program is a class named Hello, whose main method executes one statement named System.out.println
+```
+System.out.println
+```
+* Java programs use a statement called System.out.println to instruct the computer to print a line of output on the console
+* Two ways to use System.out.println :
+```c 
+System.out.println("<Message>");
+```
+Prints the given message as a line of text on the console.
+```c
+System.out.println();
+```
+Prints a blank line on the console.
+### Scanner for Input
+```c
+import java.util.Scanner;
+public class Aaa 
+{
+public static void main(String[] args) 
+   {
+      Scanner sc=new Scanner(System.in);
+      int rollno=sc.nextInt();
+      System.out.println ("you inter:   "  + rollno); 
+    }
+}
+```
+## 2.2 Program Building Blocks
+### The Statement
+* Performs some action
+* Terminates with a semicolon (;)
+* Can span multiple lines
+#### Example:
+```c
+  System.out.println( “Programming is ”  + “not a spectator sport” );
+```
+### The Block
+* 0, 1, or more statements
+* Begins and ends with curly braces { }
+* Can be used anywhere a statement is allowed
+#### Example:
+```c
+public static void main( String [ ] args )
+{
+   System.out.println( “Hello” );
+}
+```
+### White Space
+* Space, tab, newline are white space characters
+* At least one white space character is required between a keyword and identifier
+* Any amount of white space characters are permitted between identifiers, keywords, operators, and literals
+#### Examples:
+```c
+ int a
+ 1 + 2
+ public static void main( String [] args)
+```
+### Comments
+* Comments explain the program to yourself and others
+* Block comments
+* Can span several lines
+   * Begin with  /* 
+   * End with  */
+* Compiler ignores all text between /* and */
+#### Example:
+```c
+   /* This program will print a message
+     Anderson, Franceschi 
+ */
+```
+* Line comments
+   * Start with  //
+* Compiler ignores all text from // to the end of the line
+#### Example
+```c
+  System.out.println( “Hello” ); // print Hello
+```
 
