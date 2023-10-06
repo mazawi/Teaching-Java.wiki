@@ -191,9 +191,9 @@ The pseudocode for finding the sum of a set of numbers is:
  write total
 ```
 # Important points to consider
-Java is case-sensitive. 
-The source file must be saved with the same name as the class name with a .java extension.
-The class name and the source filename must match exactly, including capitalization. 
+* Java is case-sensitive. 
+* The source file must be saved with the same name as the class name with a .java extension.
+* The class name and the source filename must match exactly, including capitalization. 
 # Error Types
 ## Compiler errors
 * Found by the compiler
