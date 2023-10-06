@@ -62,7 +62,7 @@ public static void main(String\[] args)
 ```
 ## 2.3 Structure of Java programs
 ```c
-public class **<name>** 
+public class <name>
 {
     public static void main(String[] args) 
    {
