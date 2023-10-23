@@ -113,6 +113,7 @@ public class Main
   }
 }
 ```
+[Open the example here](https://github.com/mazawi/Teaching-Java/blob/main/CH_05_Flow_Control/CH_05_Flow_Control/IF_Ex1.java)
 ## 5.6 _if / else if /_ else Statements
 
 ![image](https://github.com/mazawi/Teaching-Java/assets/45329653/ba4b2ded-8db9-47c1-8225-ef40dc1f8d11)
