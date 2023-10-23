@@ -90,7 +90,7 @@ false | false | true | false | false
 
 </html>
 
-## 5.5 if Statement
+## 5.5 _if_ Statement
 
 * Used when the program should perform an operation for one set of data, but do nothing for all other data.
 * if is used to check a specific condition whether it is True or False
@@ -111,5 +111,63 @@ public class Main
        System.out.println("Positive");
     }
   }
+}
+```
+## 5.6 _if / else if /_ else Statements
+
+![image](https://github.com/mazawi/Teaching-Java/assets/45329653/ba4b2ded-8db9-47c1-8225-ef40dc1f8d11)
+
+![image](https://github.com/mazawi/Teaching-Java/assets/45329653/aca74219-aba3-4f6f-ad18-18001c2736c1)
+
+
+```cpp
+public class Main 
+{
+  public static void main(String[] args) 
+  {
+    int x = 5;
+    if (x >  0)
+    {
+       System.out.println("Positive");
+    }
+    else if (x < 0)
+    {
+       System.out.println("Negative");
+    }
+    else
+    {
+       System.out.println("Zero");
+    }       
+  }
+}
+```
+
+Example
+```cpp
+//write a programme that prints the value of the numbers (1, 2, 3) in words
+
+public class Main
+{
+	public static void main(String[] args) 
+	{
+	    int x = 4;
+	    if (x ==1)
+	    {
+	        System.out.println("ONE");
+	    }
+	    else if (x == 2)
+	    {
+	        System.out.println("Two");
+	    }
+	    else if (x==3)
+	    {
+	        System.out.println("Three");
+	    }
+	    else
+	    {
+	        System.out.println("The number is out of range");
+	    }
+		
+	}
 }
 ```
