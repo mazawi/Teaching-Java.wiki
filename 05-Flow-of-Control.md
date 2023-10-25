@@ -114,9 +114,12 @@ public class Main
 }
 ```
 [Open the example here](https://github.com/mazawi/Teaching-Java/blob/main/CH_05_Flow_Control/CH_05_Flow_Control/IF_Ex1.java)
-## 5.6 _if / else if /_ else Statements
+## 5.6 _if / _else Statements
 
 ![image](https://github.com/mazawi/Teaching-Java/assets/45329653/ba4b2ded-8db9-47c1-8225-ef40dc1f8d11)
+
+## 5.7 _if / else if /_ else Statements
+
 
 ![image](https://github.com/mazawi/Teaching-Java/assets/45329653/aca74219-aba3-4f6f-ad18-18001c2736c1)
 
@@ -172,3 +175,62 @@ public class Main
 	}
 }
 ```
+
+## 5.8 _Switch - Case_ structure
+* The "switch-case" statement in Java is used for decision-making and control flow.
+* It's designed to select one of several code blocks to be executed based on the value of an expression.
+* The expression inside the switch statement is usually an integral data type (e.g., int or char) or an enumerated type.
+* The value of the expression is compared to various "case" values within the switch block.
+* When a match is found between the expression's value and a "case" value, the corresponding block of code is executed.
+* You can also include a "default" block to specify code that will run if no "case" matches the expression.
+* Once a "case" is matched and executed, the program will continue to execute subsequent code unless a "break" statement is used to exit the switch block.
+
+![image](https://github.com/mazawi/Teaching-Java/assets/45329653/10c13c9f-e99b-4b5e-ba22-705298b586ba)
+
+**Example 1**
+[Access the example here](https://github.com/mazawi/Teaching-Java/blob/main/CH_05_Flow_Control/CH_05_Flow_Control/Switch_Ex1.java)
+```cpp
+package CH_05_Flow_Control;
+
+public class Switch_Ex1 
+{
+    public static void main(String[] args)
+    {
+        int day = 30;
+        String dayName;
+
+        switch (day) 
+        {
+        case 1:
+        dayName = "Sunday";
+        break;
+        case 2:
+        dayName = "Monday";
+        break;
+        case 3:
+        dayName = "Tuesday";
+        break;
+        case 4:
+        dayName = "Wednesday";
+        break;
+        case 5:
+        dayName = "Thursday";
+        break;
+        case 6:
+        dayName = "Friday";
+        break;
+        case 7:
+        dayName = "Saturday";
+        break;
+    
+        default:
+        dayName = "Invalid Entry !!!";
+        }
+
+        System.out.println("Today is " + dayName);
+
+    }
+}
+
+```
+
