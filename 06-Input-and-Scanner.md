@@ -32,3 +32,5 @@ scanner.close();
 * You can handle exceptions, such as InputMismatchException or NoSuchElementException, when dealing with input to ensure your program doesn't crash due to unexpected input.
 
 * When reading from files or other sources, you'll use different classes, such as FileInputStream and BufferedReader, to handle input.
+
+[Ex1](https://github.com/mazawi/Teaching-Java/blob/main/CH_06_Input/Ex1.java)
