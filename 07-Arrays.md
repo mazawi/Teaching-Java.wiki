@@ -11,3 +11,17 @@ String[] namesArray = new String[100];
 ```
 However, it's crucial to note that the above array is restricted to accommodating precisely 100 names. In Java arrays, the number of values is inherently fixed, meaning the array size remains constant once established. This ensures a predictable and structured approach to managing data within the array.
 
+**Array Declaration and Instantiation:**
+
+Arrays, being objects in Java, involve a two-step process for creation:
+
+1. **Declaring a Reference:**
+   - Declare a reference to the array using this syntax: `datatype[] arrayName;`
+   - Example: `int[] numbers;`
+
+2. **Instantiating the Array:**
+   - Utilize this syntax to instantiate the array: `arrayName = new datatype[size];`
+     - Here, `size` is an expression evaluating to an integer, specifying the desired number of elements.
+   - Example: `numbers = new int[5];`
+
+This distinction between declaration and instantiation facilitates a clear and systematic approach to working with arrays in Java, allowing for efficient memory allocation and dynamic usage.
